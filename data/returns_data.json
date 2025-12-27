@@ -1,0 +1,352 @@
+[
+  {
+    "SKU": "MN-01",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "9",
+    "Return Quantity \n(Last 60 days)": "18",
+    "Return Quantity \n(Last 90 days)": "26"
+  },
+  {
+    "SKU": "MN-02",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "14",
+    "Return Quantity \n(Last 90 days)": "24"
+  },
+  {
+    "SKU": "MN-03",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "10",
+    "Return Quantity \n(Last 90 days)": "13"
+  },
+  {
+    "SKU": "MN-04",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "6",
+    "Return Quantity \n(Last 90 days)": "16"
+  },
+  {
+    "SKU": "MN-09",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "2",
+    "Return Quantity \n(Last 60 days)": "7",
+    "Return Quantity \n(Last 90 days)": "11"
+  },
+  {
+    "SKU": "MN-08",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "3",
+    "Return Quantity \n(Last 60 days)": "4",
+    "Return Quantity \n(Last 90 days)": "6"
+  },
+  {
+    "SKU": "MN-10",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "9",
+    "Return Quantity \n(Last 60 days)": "11",
+    "Return Quantity \n(Last 90 days)": "19"
+  },
+  {
+    "SKU": "MN-11",
+    "Return Quantity \n(Last 7 days)": "3",
+    "Return Quantity \n(Last 30 days)": "6",
+    "Return Quantity \n(Last 60 days)": "8",
+    "Return Quantity \n(Last 90 days)": "10"
+  },
+  {
+    "SKU": "MN-12",
+    "Return Quantity \n(Last 7 days)": "4",
+    "Return Quantity \n(Last 30 days)": "13",
+    "Return Quantity \n(Last 60 days)": "17",
+    "Return Quantity \n(Last 90 days)": "24"
+  },
+  {
+    "SKU": "MN-13",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "11",
+    "Return Quantity \n(Last 90 days)": "16"
+  },
+  {
+    "SKU": "MN-14",
+    "Return Quantity \n(Last 7 days)": "23",
+    "Return Quantity \n(Last 30 days)": "79",
+    "Return Quantity \n(Last 60 days)": "112",
+    "Return Quantity \n(Last 90 days)": "145"
+  },
+  {
+    "SKU": "MN-15",
+    "Return Quantity \n(Last 7 days)": "16",
+    "Return Quantity \n(Last 30 days)": "44",
+    "Return Quantity \n(Last 60 days)": "79",
+    "Return Quantity \n(Last 90 days)": "111"
+  },
+  {
+    "SKU": "MN-16",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "10",
+    "Return Quantity \n(Last 60 days)": "23",
+    "Return Quantity \n(Last 90 days)": "31"
+  },
+  {
+    "SKU": "MN-17",
+    "Return Quantity \n(Last 7 days)": "-",
+    "Return Quantity \n(Last 30 days)": "2",
+    "Return Quantity \n(Last 60 days)": "6",
+    "Return Quantity \n(Last 90 days)": "15"
+  },
+  {
+    "SKU": "MN-18",
+    "Return Quantity \n(Last 7 days)": "6",
+    "Return Quantity \n(Last 30 days)": "18",
+    "Return Quantity \n(Last 60 days)": "40",
+    "Return Quantity \n(Last 90 days)": "53"
+  },
+  {
+    "SKU": "MN-19",
+    "Return Quantity \n(Last 7 days)": "7",
+    "Return Quantity \n(Last 30 days)": "24",
+    "Return Quantity \n(Last 60 days)": "40",
+    "Return Quantity \n(Last 90 days)": "59"
+  },
+  {
+    "SKU": "MN-20",
+    "Return Quantity \n(Last 7 days)": "8",
+    "Return Quantity \n(Last 30 days)": "22",
+    "Return Quantity \n(Last 60 days)": "51",
+    "Return Quantity \n(Last 90 days)": "81"
+  },
+  {
+    "SKU": "MN-21",
+    "Return Quantity \n(Last 7 days)": "7",
+    "Return Quantity \n(Last 30 days)": "25",
+    "Return Quantity \n(Last 60 days)": "38",
+    "Return Quantity \n(Last 90 days)": "51"
+  },
+  {
+    "SKU": "MN-22",
+    "Return Quantity \n(Last 7 days)": "8",
+    "Return Quantity \n(Last 30 days)": "21",
+    "Return Quantity \n(Last 60 days)": "32",
+    "Return Quantity \n(Last 90 days)": "45"
+  },
+  {
+    "SKU": "MN-23",
+    "Return Quantity \n(Last 7 days)": "7",
+    "Return Quantity \n(Last 30 days)": "22",
+    "Return Quantity \n(Last 60 days)": "44",
+    "Return Quantity \n(Last 90 days)": "66"
+  },
+  {
+    "SKU": "MN-24",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "8",
+    "Return Quantity \n(Last 60 days)": "34",
+    "Return Quantity \n(Last 90 days)": "43"
+  },
+  {
+    "SKU": "MN-25",
+    "Return Quantity \n(Last 7 days)": "21",
+    "Return Quantity \n(Last 30 days)": "73",
+    "Return Quantity \n(Last 60 days)": "126",
+    "Return Quantity \n(Last 90 days)": "167"
+  },
+  {
+    "SKU": "MN-26",
+    "Return Quantity \n(Last 7 days)": "12",
+    "Return Quantity \n(Last 30 days)": "30",
+    "Return Quantity \n(Last 60 days)": "99",
+    "Return Quantity \n(Last 90 days)": "119"
+  },
+  {
+    "SKU": "MN-27",
+    "Return Quantity \n(Last 7 days)": "8",
+    "Return Quantity \n(Last 30 days)": "21",
+    "Return Quantity \n(Last 60 days)": "34",
+    "Return Quantity \n(Last 90 days)": "50"
+  },
+  {
+    "SKU": "MN-28",
+    "Return Quantity \n(Last 7 days)": "11",
+    "Return Quantity \n(Last 30 days)": "45",
+    "Return Quantity \n(Last 60 days)": "101",
+    "Return Quantity \n(Last 90 days)": "137"
+  },
+  {
+    "SKU": "MN-29",
+    "Return Quantity \n(Last 7 days)": "16",
+    "Return Quantity \n(Last 30 days)": "72",
+    "Return Quantity \n(Last 60 days)": "142",
+    "Return Quantity \n(Last 90 days)": "237"
+  },
+  {
+    "SKU": "MN-30",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "8",
+    "Return Quantity \n(Last 60 days)": "20",
+    "Return Quantity \n(Last 90 days)": "33"
+  },
+  {
+    "SKU": "MN-31",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "7",
+    "Return Quantity \n(Last 60 days)": "15",
+    "Return Quantity \n(Last 90 days)": "29"
+  },
+  {
+    "SKU": "MN-32",
+    "Return Quantity \n(Last 7 days)": "11",
+    "Return Quantity \n(Last 30 days)": "16",
+    "Return Quantity \n(Last 60 days)": "21",
+    "Return Quantity \n(Last 90 days)": "28"
+  },
+  {
+    "SKU": "MN-33",
+    "Return Quantity \n(Last 7 days)": "3",
+    "Return Quantity \n(Last 30 days)": "13",
+    "Return Quantity \n(Last 60 days)": "24",
+    "Return Quantity \n(Last 90 days)": "28"
+  },
+  {
+    "SKU": "MN-34",
+    "Return Quantity \n(Last 7 days)": "6",
+    "Return Quantity \n(Last 30 days)": "14",
+    "Return Quantity \n(Last 60 days)": "21",
+    "Return Quantity \n(Last 90 days)": "44"
+  },
+  {
+    "SKU": "MN-35",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "8",
+    "Return Quantity \n(Last 60 days)": "20",
+    "Return Quantity \n(Last 90 days)": "28"
+  },
+  {
+    "SKU": "MN-36",
+    "Return Quantity \n(Last 7 days)": "6",
+    "Return Quantity \n(Last 30 days)": "36",
+    "Return Quantity \n(Last 60 days)": "68",
+    "Return Quantity \n(Last 90 days)": "96"
+  },
+  {
+    "SKU": "MN-37",
+    "Return Quantity \n(Last 7 days)": "5",
+    "Return Quantity \n(Last 30 days)": "9",
+    "Return Quantity \n(Last 60 days)": "18",
+    "Return Quantity \n(Last 90 days)": "24"
+  },
+  {
+    "SKU": "MN-38",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "21",
+    "Return Quantity \n(Last 60 days)": "42",
+    "Return Quantity \n(Last 90 days)": "67"
+  },
+  {
+    "SKU": "MN-39",
+    "Return Quantity \n(Last 7 days)": "12",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "7",
+    "Return Quantity \n(Last 90 days)": "10"
+  },
+  {
+    "SKU": "MN-40",
+    "Return Quantity \n(Last 7 days)": "9",
+    "Return Quantity \n(Last 30 days)": "38",
+    "Return Quantity \n(Last 60 days)": "63",
+    "Return Quantity \n(Last 90 days)": "98"
+  },
+  {
+    "SKU": "MN-41",
+    "Return Quantity \n(Last 7 days)": "7",
+    "Return Quantity \n(Last 30 days)": "12",
+    "Return Quantity \n(Last 60 days)": "28",
+    "Return Quantity \n(Last 90 days)": "57"
+  },
+  {
+    "SKU": "MN-42",
+    "Return Quantity \n(Last 7 days)": "5",
+    "Return Quantity \n(Last 30 days)": "28",
+    "Return Quantity \n(Last 60 days)": "48",
+    "Return Quantity \n(Last 90 days)": "83"
+  },
+  {
+    "SKU": "MN-43",
+    "Return Quantity \n(Last 7 days)": "3",
+    "Return Quantity \n(Last 30 days)": "5",
+    "Return Quantity \n(Last 60 days)": "12",
+    "Return Quantity \n(Last 90 days)": "16"
+  },
+  {
+    "SKU": "MN-44",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "7",
+    "Return Quantity \n(Last 60 days)": "11",
+    "Return Quantity \n(Last 90 days)": "17"
+  },
+  {
+    "SKU": "MN-48",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "1",
+    "Return Quantity \n(Last 60 days)": "2",
+    "Return Quantity \n(Last 90 days)": "7"
+  },
+  {
+    "SKU": "MN-49",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "7",
+    "Return Quantity \n(Last 60 days)": "14",
+    "Return Quantity \n(Last 90 days)": "27"
+  },
+  {
+    "SKU": "MN-45",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "3",
+    "Return Quantity \n(Last 60 days)": "11",
+    "Return Quantity \n(Last 90 days)": "15"
+  },
+  {
+    "SKU": "MN-46",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "3",
+    "Return Quantity \n(Last 60 days)": "8",
+    "Return Quantity \n(Last 90 days)": "11"
+  },
+  {
+    "SKU": "MN-47",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "10",
+    "Return Quantity \n(Last 60 days)": "11",
+    "Return Quantity \n(Last 90 days)": "17"
+  },
+  {
+    "SKU": "MN-50",
+    "Return Quantity \n(Last 7 days)": "0",
+    "Return Quantity \n(Last 30 days)": "10",
+    "Return Quantity \n(Last 60 days)": "18",
+    "Return Quantity \n(Last 90 days)": "25"
+  },
+  {
+    "SKU": "MN-07",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "8",
+    "Return Quantity \n(Last 90 days)": "15"
+  },
+  {
+    "SKU": "MN-05",
+    "Return Quantity \n(Last 7 days)": "2",
+    "Return Quantity \n(Last 30 days)": "4",
+    "Return Quantity \n(Last 60 days)": "4",
+    "Return Quantity \n(Last 90 days)": "6"
+  },
+  {
+    "SKU": "MN-06",
+    "Return Quantity \n(Last 7 days)": "1",
+    "Return Quantity \n(Last 30 days)": "2",
+    "Return Quantity \n(Last 60 days)": "3",
+    "Return Quantity \n(Last 90 days)": "3"
+  }
+]

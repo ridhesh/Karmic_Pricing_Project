@@ -1,0 +1,352 @@
+[
+  {
+    "SKU": "MN-01",
+    "Avg_Competitor_Price": "$36.90",
+    "Lowest_Competitor_Price": "$31.95",
+    "Highest_Competitor_Price": "$44.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-02",
+    "Avg_Competitor_Price": "$32.50",
+    "Lowest_Competitor_Price": "$27.90",
+    "Highest_Competitor_Price": "$39.95",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-03",
+    "Avg_Competitor_Price": "$35.20",
+    "Lowest_Competitor_Price": "$29.99",
+    "Highest_Competitor_Price": "$42.50",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-04",
+    "Avg_Competitor_Price": "$28.40",
+    "Lowest_Competitor_Price": "$24.50",
+    "Highest_Competitor_Price": "$35.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-05",
+    "Avg_Competitor_Price": "$23.90",
+    "Lowest_Competitor_Price": "$18.95",
+    "Highest_Competitor_Price": "-",
+    "Competitor_Count": "3"
+  },
+  {
+    "SKU": "MN-06",
+    "Avg_Competitor_Price": "$15.80",
+    "Lowest_Competitor_Price": "$12.99",
+    "Highest_Competitor_Price": "$21.50",
+    "Competitor_Count": "4"
+  },
+  {
+    "SKU": "MN-07",
+    "Avg_Competitor_Price": "$33.50",
+    "Lowest_Competitor_Price": "$28.90",
+    "Highest_Competitor_Price": "$41.95",
+    "Competitor_Count": "10"
+  },
+  {
+    "SKU": "MN-08",
+    "Avg_Competitor_Price": "$31.20",
+    "Lowest_Competitor_Price": "$25.95",
+    "Highest_Competitor_Price": "$39.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-09",
+    "Avg_Competitor_Price": "$15.60",
+    "Lowest_Competitor_Price": "$11.99",
+    "Highest_Competitor_Price": "$22.90",
+    "Competitor_Count": "5"
+  },
+  {
+    "SKU": "MN-10",
+    "Avg_Competitor_Price": "$20.50",
+    "Lowest_Competitor_Price": "$16.95",
+    "Highest_Competitor_Price": "$26.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-11",
+    "Avg_Competitor_Price": "$17.80",
+    "Lowest_Competitor_Price": "$14.99",
+    "Highest_Competitor_Price": "$23.50",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-12",
+    "Avg_Competitor_Price": "$21.40",
+    "Lowest_Competitor_Price": "$17.95",
+    "Highest_Competitor_Price": "$27.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-13",
+    "Avg_Competitor_Price": "$24.20",
+    "Lowest_Competitor_Price": "$19.99",
+    "Highest_Competitor_Price": "$31.50",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-14",
+    "Avg_Competitor_Price": "$27.80",
+    "Lowest_Competitor_Price": "$23.95",
+    "Highest_Competitor_Price": "$35.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-15",
+    "Avg_Competitor_Price": "$22.40",
+    "Lowest_Competitor_Price": "$18.99",
+    "Highest_Competitor_Price": "$29.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-16",
+    "Avg_Competitor_Price": "$20.10",
+    "Lowest_Competitor_Price": "$16.95",
+    "Highest_Competitor_Price": "$26.50",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-17",
+    "Avg_Competitor_Price": "$31.50",
+    "Lowest_Competitor_Price": "$26.99",
+    "Highest_Competitor_Price": "$39.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-18",
+    "Avg_Competitor_Price": "$28.80",
+    "Lowest_Competitor_Price": "$24.50",
+    "Highest_Competitor_Price": "$36.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-19",
+    "Avg_Competitor_Price": "$38.90",
+    "Lowest_Competitor_Price": "$32.95",
+    "Highest_Competitor_Price": "$49.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-20",
+    "Avg_Competitor_Price": "$12.50",
+    "Lowest_Competitor_Price": "$9.99",
+    "Highest_Competitor_Price": "$16.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-21",
+    "Avg_Competitor_Price": "$23.10",
+    "Lowest_Competitor_Price": "$18.99",
+    "Highest_Competitor_Price": "$29.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-22",
+    "Avg_Competitor_Price": "$21.90",
+    "Lowest_Competitor_Price": "$17.95",
+    "Highest_Competitor_Price": "$27.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-23",
+    "Avg_Competitor_Price": "$10.50",
+    "Lowest_Competitor_Price": "$8.49",
+    "Highest_Competitor_Price": "$14.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-24",
+    "Avg_Competitor_Price": "$20.80",
+    "Lowest_Competitor_Price": "$16.95",
+    "Highest_Competitor_Price": "$26.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-25",
+    "Avg_Competitor_Price": "$35.50",
+    "Lowest_Competitor_Price": "$29.99",
+    "Highest_Competitor_Price": "$44.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-26",
+    "Avg_Competitor_Price": "$30.40",
+    "Lowest_Competitor_Price": "$25.95",
+    "Highest_Competitor_Price": "$38.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-27",
+    "Avg_Competitor_Price": "$29.90",
+    "Lowest_Competitor_Price": "$24.99",
+    "Highest_Competitor_Price": "$37.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-28",
+    "Avg_Competitor_Price": "$26.20",
+    "Lowest_Competitor_Price": "$21.95",
+    "Highest_Competitor_Price": "$33.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-29",
+    "Avg_Competitor_Price": "$22.80",
+    "Lowest_Competitor_Price": "$18.95",
+    "Highest_Competitor_Price": "$29.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-30",
+    "Avg_Competitor_Price": "$36.40",
+    "Lowest_Competitor_Price": "$30.99",
+    "Highest_Competitor_Price": "$45.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-31",
+    "Avg_Competitor_Price": "$29.80",
+    "Lowest_Competitor_Price": "$24.95",
+    "Highest_Competitor_Price": "$37.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-32",
+    "Avg_Competitor_Price": "$27.50",
+    "Lowest_Competitor_Price": "$22.99",
+    "Highest_Competitor_Price": "$34.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-33",
+    "Avg_Competitor_Price": "NA",
+    "Lowest_Competitor_Price": "$21.95",
+    "Highest_Competitor_Price": "$33.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-34",
+    "Avg_Competitor_Price": "$33.80",
+    "Lowest_Competitor_Price": "$27.99",
+    "Highest_Competitor_Price": "$42.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-35",
+    "Avg_Competitor_Price": "$32.90",
+    "Lowest_Competitor_Price": "$26.95",
+    "Highest_Competitor_Price": "$41.90",
+    "Competitor_Count": "9"
+  },
+  {
+    "SKU": "MN-36",
+    "Avg_Competitor_Price": "$30.10",
+    "Lowest_Competitor_Price": "$24.99",
+    "Highest_Competitor_Price": "$37.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-37",
+    "Avg_Competitor_Price": "$29.40",
+    "Lowest_Competitor_Price": "$24.95",
+    "Highest_Competitor_Price": "$36.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-38",
+    "Avg_Competitor_Price": "$31.20",
+    "Lowest_Competitor_Price": "$25.99",
+    "Highest_Competitor_Price": "$39.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-39",
+    "Avg_Competitor_Price": "$25.80",
+    "Lowest_Competitor_Price": "$20.95",
+    "Highest_Competitor_Price": "$32.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-40",
+    "Avg_Competitor_Price": "$24.90",
+    "Lowest_Competitor_Price": "$19.95",
+    "Highest_Competitor_Price": "$31.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-41",
+    "Avg_Competitor_Price": "$82.50",
+    "Lowest_Competitor_Price": "$69.95",
+    "Highest_Competitor_Price": "$99.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-42",
+    "Avg_Competitor_Price": "$76.80",
+    "Lowest_Competitor_Price": "$64.99",
+    "Highest_Competitor_Price": "$94.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-43",
+    "Avg_Competitor_Price": "$14.80",
+    "Lowest_Competitor_Price": "$11.99",
+    "Highest_Competitor_Price": "$19.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-44",
+    "Avg_Competitor_Price": "$0.00",
+    "Lowest_Competitor_Price": "$9.99",
+    "Highest_Competitor_Price": "$17.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-45",
+    "Avg_Competitor_Price": "$31.40",
+    "Lowest_Competitor_Price": "$25.95",
+    "Highest_Competitor_Price": "$39.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-46",
+    "Avg_Competitor_Price": "$28.90",
+    "Lowest_Competitor_Price": "$23.95",
+    "Highest_Competitor_Price": "$36.90",
+    "Competitor_Count": "7"
+  },
+  {
+    "SKU": "MN-47",
+    "Avg_Competitor_Price": "$80.40",
+    "Lowest_Competitor_Price": "$67.99",
+    "Highest_Competitor_Price": "$98.90",
+    "Competitor_Count": "6"
+  },
+  {
+    "SKU": "MN-48",
+    "Avg_Competitor_Price": "$88.20",
+    "Lowest_Competitor_Price": "$74.95",
+    "Highest_Competitor_Price": "$109.90",
+    "Competitor_Count": "5"
+  },
+  {
+    "SKU": "MN-49",
+    "Avg_Competitor_Price": "$33.10",
+    "Lowest_Competitor_Price": "$27.95",
+    "Highest_Competitor_Price": "$41.90",
+    "Competitor_Count": "8"
+  },
+  {
+    "SKU": "MN-50",
+    "Avg_Competitor_Price": "$30.20",
+    "Lowest_Competitor_Price": "$24.95",
+    "Highest_Competitor_Price": "$38.90",
+    "Competitor_Count": "8"
+  }
+]
